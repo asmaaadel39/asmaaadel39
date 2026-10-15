@@ -1,9 +1,16 @@
-- 👋 Hi, I’m @asmaaadel39
-- 👀 I’m interested in Data Science .
-- 💞️ I’m looking to collaborate on Data Science projects.
-- 📫 Reach me via mail "asmaaaddel227@gmail.com"
+## Hi, I'm Asmaa 👋
 
-<!---
-asmaaadel39/asmaaadel39 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm transitioning into **Product Management** with a background in **AI/ML, Data Science, and AI Education**.
+I'm interested in where data meets real user problems, and in building products people actually value.
+
+### 🔭 What I'm doing now
+- Learning product management and sharing what I learn on [LinkedIn](https://www.linkedin.com/in/asmaa-adel-44435a204/)
+- Applying PM thinking to AI/ML projects: from the user problem to measurable value
+
+### 🧰 Background
+- **AI/ML & Data Science:** Python, machine learning, data analysis
+- **AI Education:** teaching and explaining complex tech simply
+- **Product:** lifecycle, value creation, stakeholder management, Agile
+
+### 📫 Let's connect
+[LinkedIn](https://www.linkedin.com/in/asmaa-adel-44435a204/) • [Email](asmaaaddel227@gmail.com)
